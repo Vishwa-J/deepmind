@@ -1,0 +1,1 @@
+This repo is for tracking my prep for ai/ml fundamentals
